@@ -1,8 +1,7 @@
 # Software Prerequisites #
 
 * ReactJs
-* Node , NPM
-* JDK
+* Node , NPM , OpenJDK 8
 * Android Studio https://developer.android.com/
 * Vysor https://www.vysor.io/download 
 * NDK old Version **20.0.5594570** needed to be compatible.
