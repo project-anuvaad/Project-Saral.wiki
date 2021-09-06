@@ -32,11 +32,12 @@
 * Install node and mongodb in your local machine.
 * After taking pull of project from git .Install npm packages by npm i for installing all the dependencies.
 * Create a sub folder inside backend folder name it as config .
-* Now create a file in config\dev.config and paste below commands
+* Now create a file in **config\dev.env** and paste below commands
 
-`PORT=3000`
-`MONGODB_URL=mongodb://localhost:27017/up_saraldata_dev`
-`JWT_SECRET=UP_SARALDATA_NODE`
+`PORT=3000`. 
+`MONGODB_URL=mongodb://localhost:27017/up_saraldata_dev`. 
+`JWT_SECRET=UP_SARALDATA_NODE`. 
+
 
 * npm run dev
 * Successful backend local deployment should show Server is up on port 3000
