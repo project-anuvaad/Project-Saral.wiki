@@ -5,6 +5,7 @@
 * Android Studio https://developer.android.com/
 * Vysor https://www.vysor.io/download 
 * NDK old Version **20.0.5594570** needed to be compatible.
+  Use command `sdkmanager 'ndk;20.0.5594570'`  to switch to ndk **20.0.5594570**. (This command is handy on Mac or Linux)
 
 # Frontend Setup #
 
