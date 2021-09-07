@@ -50,3 +50,4 @@
 # Useful Developer Tools #
 
 https://www.npmjs.com/package/react-devtools
+Note: For current version of saral execute `npm i -g react-devtools@"<4.11.0"`
