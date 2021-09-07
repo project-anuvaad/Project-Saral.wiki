@@ -45,3 +45,8 @@
 
 * npm run dev
 * Successful backend local deployment should show Server is up on port 3000
+
+
+# Useful Developer Tools #
+
+https://www.npmjs.com/package/react-devtools
