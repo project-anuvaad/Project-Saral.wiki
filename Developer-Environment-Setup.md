@@ -46,6 +46,16 @@
 * npm run dev
 * Successful backend local deployment should show Server is up on port 3000
 
+# Backend Data Load #
+
+* Make sure backend server is running
+* Command to delete/clean existing data:
+
+  `node ./data/import-data.js --delete`
+
+* Command to load data from data files in ./backend/data folder.
+
+  `node ./data/import-data.js --import`
 
 # Useful Developer Tools #
 
