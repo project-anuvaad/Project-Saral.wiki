@@ -112,5 +112,5 @@ networks:
 ```
 
 ## From RUN AND DEBUG run **Docker: Attach to Node** ##
-
+### Add break points to scripts that appear in LOADED SCRIPTS pane in the editor. 
 
