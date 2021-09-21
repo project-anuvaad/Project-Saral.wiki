@@ -39,7 +39,7 @@
 
 >> `PORT=3000`.  
 
->> `MONGODB_URL=mongodb://localhost:27017/up_saraldata_dev`. 
+>> `MONGODB_URL=mongodb://localhost:27017/saraldata_dev`. 
 
 >> `JWT_SECRET=SARALDATA_NODE`. 
 
