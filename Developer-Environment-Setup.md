@@ -1,6 +1,6 @@
 # Software Prerequisites #
 
-* ReactJs
+* React Native https://reactnative.dev/ 
 * Node , NPM , OpenJDK 8
 * Android Studio https://developer.android.com/
 * Vysor https://www.vysor.io/download 
