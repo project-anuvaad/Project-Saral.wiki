@@ -41,7 +41,7 @@
 
 >> `MONGODB_URL=mongodb://localhost:27017/up_saraldata_dev`. 
 
->> `JWT_SECRET=UP_SARALDATA_NODE`. 
+>> `JWT_SECRET=SARALDATA_NODE`. 
 
 
 
