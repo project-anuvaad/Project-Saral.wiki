@@ -7,6 +7,13 @@
 * NDK old Version **20.0.5594570** needed to be compatible.
   Use command `sdkmanager 'ndk;20.0.5594570'`  to switch to ndk **20.0.5594570**. (This command is handy on Mac or Linux)
 
+# Other tools used for ROI Layout generation #
+* Microsoft VoTT(Visual Object Tagging Tool)
+https://github.com/microsoft/VoTT 
+* Jupyter Notebook for transforming VoTT raw json to Saral ROI json. Refer repo specs\v1\README.md file for more details. 
+https://jupyter.org/
+
+
 # Frontend Setup #
 
 * Install React Native and other software as per instructions @ https://reactnative.dev/docs/environment-setup
