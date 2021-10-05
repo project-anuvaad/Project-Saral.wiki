@@ -6,6 +6,6 @@
 
 `adb logcat`
 
-# Capture scanned images from phone
+# Capture scanned images from Android phone
 
 > 
