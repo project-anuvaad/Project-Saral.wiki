@@ -5,3 +5,7 @@
 > use the below log command to get android logs.
 
 `adb logcat`
+
+# Capture scanned images from phone
+
+> 
