@@ -26,7 +26,7 @@ https://jupyter.org/
 
 * Register on google firebase (https://firebase.google.com/) , add saral project on firebase dashboard and download corresponding **google-services.json**.
 
-* Place downloaded  google-services.json under %FRONTEND_FOLDER%/android/app folder.
+* Place downloaded  google-services.json under %FRONTEND_FOLDER%/SaralApp/android/app folder.
 
 *  Once Vysor and AVD configured as per the instructions follow below build and run commands to bring up the application.
   * Open command prompt in **%FRONTEND_FOLDER%** and run "npm i" command.
