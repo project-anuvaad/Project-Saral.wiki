@@ -33,7 +33,7 @@ https://jupyter.org/
   * cd android && gradlew clean && cd..
   * npx react-native run-android
 
-* Make sure backend **BASE_URL** is configured in **%FRONTEND_FOLDER%/src/configs/config.js** file.
+* Make sure backend **BASE_URL** is configured in **%FRONTEND_FOLDER%/SaralApp/src/configs/config.js** file.
 
 * Successful frontend deployment should show SARAL OCR login screen on AVD.
 
