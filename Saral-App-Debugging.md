@@ -26,3 +26,9 @@ SaralSDKOpenCVScannerActivity.java
 `adb pull <image path in android phone found in above logs>`
 example:
 `adb pull /storage/emulated/0/Android/data/com.saralapp/files/Download/table_4Fg.jpg`
+
+# SaralSdk log tracing from Android studio
+In Android studio ,open Logcat view at the bottom while running android application.
+Use "SrlSdk" as filter in Logcat view to monitor Saral SDK logs. This is easy way to monitor whats happening with in SaralSDK code.
+
+
