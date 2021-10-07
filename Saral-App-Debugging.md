@@ -28,7 +28,10 @@ example:
 `adb pull /storage/emulated/0/Android/data/com.saralapp/files/Download/table_4Fg.jpg`
 
 # SaralSdk log tracing from Android studio
-In Android studio ,open Logcat view at the bottom while running android application.
-Use "SrlSdk" as filter in Logcat view to monitor Saral SDK logs. This is easy way to monitor whats happening with in SaralSDK code.
+In Android studio,open Logcat view at the bottom while running android application.
+Use "SrlSdk" as a filter in Logcat view to monitoring Saral SDK logs. This is easy way to monitor whats happening with in SaralSDK code.
 
-
+# Navigate to the Android device path to check files stored.
+`adb shell cd <Path>`
+>Example:
+>`storage/emulated/0/Android/data/com.saralapp/files/Download`
