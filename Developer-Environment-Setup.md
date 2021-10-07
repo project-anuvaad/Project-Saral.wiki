@@ -6,7 +6,9 @@
 * Vysor https://www.vysor.io/download 
 * NDK old Version **20.0.5594570** needed to be compatible.
   Use command `sdkmanager 'ndk;20.0.5594570'`  to switch to ndk **20.0.5594570**. (This command is handy on Mac or Linux)
-## Optional softwares ##
+* Saral SDK (This SDK is embedded in SaralApp code base). Refer below documentation.
+https://github.com/project-anuvaad/react-native-saral-sdk
+## Optional software ##
 * Docker to bring up backend as a container (https://docs.docker.com/desktop/)
 
 # Other tools used for ROI Layout generation #
