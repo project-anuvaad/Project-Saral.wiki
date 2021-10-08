@@ -1,4 +1,4 @@
- | Technology | Purpose | Resource |
+ | Technology | Purpose | Reference |
  |---|---|---|
 |OpenCV|Real time computer vision technology for OCR use cases.| [https://opencv.org/](https://opencv.org/)|
 |TensorFlow|Machine Learning Platform for OCR use cases |https://tensorflow.org/|
