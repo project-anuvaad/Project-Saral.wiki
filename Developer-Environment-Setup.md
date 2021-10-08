@@ -75,6 +75,8 @@ https://jupyter.org/
 
   `node ./data/import-data.js --import`
 
+[Backend Data Setup](https://github.com/project-anuvaad/Project-Saral/blob/v1-develop/v1.0/backend/data/README.md)
+
 # Useful Developer Tools #
 
 https://www.npmjs.com/package/react-devtools
