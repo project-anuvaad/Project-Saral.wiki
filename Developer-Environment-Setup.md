@@ -57,9 +57,12 @@ https://jupyter.org/
 >> `JWT_SECRET=SARALDATA_NODE`. 
 
 
-
 * npm run dev
 * Successful backend local deployment should show Server is up on port 3000
+
+# Backend DevOps #
+
+* [Backend Devops](https://github.com/project-anuvaad/Project-Saral/blob/v1-develop/v1.0/backend/README.md)
 
 # Backend Data Load #
 
@@ -71,7 +74,6 @@ https://jupyter.org/
 * Command to load data from data files in ./backend/data folder.
 
   `node ./data/import-data.js --import`
-* [Backend Devops](https://github.com/project-anuvaad/Project-Saral/blob/v1-develop/v1.0/backend/README.md)
 
 # Useful Developer Tools #
 
