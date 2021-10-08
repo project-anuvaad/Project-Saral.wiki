@@ -15,7 +15,7 @@ https://github.com/project-anuvaad/react-native-saral-sdk
 * Microsoft VoTT(Visual Object Tagging Tool)
 https://github.com/microsoft/VoTT 
 VoTT Project Setup Video : https://www.youtube.com/watch?v=uXxE4Sas3uQ
-* Jupyter Notebook for transforming VoTT raw json to Saral ROI json. Refer repo specs\v1\README.md file for more details. 
+* Jupyter Notebook for transforming VoTT raw json to Saral ROI json. Refer repo **specs\v1\README.md** file for more details. 
 https://jupyter.org/
 * PostMan to invoke Rest APIs
 
