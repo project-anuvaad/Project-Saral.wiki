@@ -11,7 +11,7 @@ https://github.com/project-anuvaad/react-native-saral-sdk
 ## Optional software ##
 * Docker to bring up backend as a container (https://docs.docker.com/desktop/)
 
-# Other tools used for ROI Layout generation #
+# Other tools used #
 * Microsoft VoTT(Visual Object Tagging Tool)
 https://github.com/microsoft/VoTT 
 VoTT Project Setup Video : https://www.youtube.com/watch?v=uXxE4Sas3uQ
