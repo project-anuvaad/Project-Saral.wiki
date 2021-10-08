@@ -71,6 +71,7 @@ https://jupyter.org/
 * Command to load data from data files in ./backend/data folder.
 
   `node ./data/import-data.js --import`
+* [Backend Devops](https://github.com/project-anuvaad/Project-Saral/blob/v1-develop/v1.0/backend/README.md)
 
 # Useful Developer Tools #
 
