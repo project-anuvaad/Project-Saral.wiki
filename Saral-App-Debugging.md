@@ -35,3 +35,15 @@ Use "SrlSdk" as a filter in Logcat view to monitoring Saral SDK logs. This is ea
 `adb shell cd <Path>`
 >Example:
 >`storage/emulated/0/Android/data/com.saralapp/files/Download`
+
+# Debug React Native Layer
+
+1. Install react-native-cli using below command.
+
+`npm install --global react-native-cli`
+
+2. Run the below command from the frontend folder
+
+`react-native run-android`
+
+3. 
