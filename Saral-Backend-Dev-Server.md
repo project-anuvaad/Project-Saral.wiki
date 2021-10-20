@@ -22,3 +22,10 @@ https://jenkins.idc.tarento.com/job/Saral/job/deploy-to-poc/
 >[manually-generating-your-ssh-key-in-mac-os-x](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-mac-os-x)
 
 > [Generate-ssh-key-windows-10](https://phoenixnap.com/kb/generate-ssh-key-windows-10)
+
+
+## Server availability Check
+
+> `curl -d '{"schoolId": "1","password": "tarento@123","classes": true}' -H 'Content-Type: application/json' http://saral-dev-api.anuvaad.org:3005/schools/login`
+
+> `curl -d '{"schoolId": "1","password": "tarento@123","classes": true}' -H 'Content-Type: application/json' https://saral-dev-api.anuvaad.org:3005/schools/login`
