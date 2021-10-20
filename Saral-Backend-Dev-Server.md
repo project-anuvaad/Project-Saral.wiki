@@ -18,5 +18,7 @@ https://jenkins.idc.tarento.com/job/Saral/job/deploy-to-poc/
 `http://saral-dev-api.anuvaad.org:3005`
 
 ## Public Certificates Setup on Developers Machine
-[manually-generating-your-ssh-key-in-mac-os-x](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-mac-os-x)
-[Generate-ssh-key-windows-10](https://phoenixnap.com/kb/generate-ssh-key-windows-10)
+
+>[manually-generating-your-ssh-key-in-mac-os-x](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-mac-os-x)
+
+> [Generate-ssh-key-windows-10](https://phoenixnap.com/kb/generate-ssh-key-windows-10)
