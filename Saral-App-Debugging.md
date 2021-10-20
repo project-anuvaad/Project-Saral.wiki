@@ -47,4 +47,5 @@ Use "SrlSdk" as a filter in Logcat view to monitoring Saral SDK logs. This is ea
 `react-native run-android`
 
 3. Run below command to trace logs.
+
 `react-native log-android`
