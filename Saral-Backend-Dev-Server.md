@@ -16,6 +16,7 @@ https://jenkins.idc.tarento.com/job/Saral/job/deploy-to-poc/
 ## Backend APIs
 
 `http://saral-dev-api.anuvaad.org:3005`
+`https://saral-dev-api.anuvaad.org`
 
 ## Public Certificates Setup on Developers Machine
 
