@@ -4,6 +4,7 @@
 2. `sudo su`
 3. `docker ps`
 4. `docker exec -it <container ID> bash`
+5. `docker service update saralpoc_gateway --force`
 
 ## CICD for Build and Deploy
 
