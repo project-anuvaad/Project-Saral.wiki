@@ -6,6 +6,7 @@
 4. `docker exec -it <container ID> bash`
 5. `docker service update saralpoc_gateway --force`
 6. `ssh -i <key> admin@server1.example.com -L 27017:server1.example.com:27017`
+7. `ssh user@localhost  -N -f -L 27017:saral-dev-api.anuvaad.org:27017`
 
 ## CICD for Build and Deploy
 
