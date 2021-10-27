@@ -46,7 +46,7 @@ https://jupyter.org/
 
 # Backend Setup #
 * Install node and mongodb in your local machine.
-* After taking pull of project from git .Install npm packages by running  `npm i`.
+* After taking pull of project from git , Install npm packages by running  `npm i` from %BACKEND_FOLDER%.
 * Create a sub folder inside backend folder name it as config .
 * Now create a file in **config\dev.env** and paste below commands
 
