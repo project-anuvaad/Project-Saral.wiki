@@ -1,9 +1,1 @@
-## Builds ##
-
-Backend Builds:
-https://jenkins.idc.tarento.com/job/Saral/job/saral-backend/
-
-Frontend Builds:
-
-
-## Deployments ##
+## [Backend Devops](https://github.com/project-anuvaad/Project-Saral/blob/v1-develop/v1.0/backend/README.md) ##
