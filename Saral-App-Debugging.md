@@ -49,3 +49,7 @@ Use "SrlSdk" as a filter in Logcat view to monitoring Saral SDK logs. This is ea
 3. Run below command to trace logs.
 
 `react-native log-android`
+
+# App Crash logs from playstore
+
+https://stackoverflow.com/questions/53612283/how-can-i-get-app-crash-log-from-google-play-console
