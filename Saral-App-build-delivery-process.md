@@ -13,7 +13,9 @@
 3. cd %FRONT_END_FOLDER%/SaralApp/android
 
 >> `gradlew assembleDebug`
+
  (OR)
+
 >> `gradlew assembleRelease`
 
 
