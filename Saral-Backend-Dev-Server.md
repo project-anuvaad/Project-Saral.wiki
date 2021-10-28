@@ -1,12 +1,14 @@
 ## Dev server Data Import
 
-1. `ssh ubuntu@saral-dev-api.anuvaad.org`
+1. `ssh ubuntu@saral-xxx-api.anuvaad.org`
 2. `sudo su`
 3. `docker ps`
 4. `docker exec -it <container ID> bash`
 5. `docker service update saralpoc_gateway --force`
 6. `ssh -i <key> admin@server1.example.com -L 27017:server1.example.com:27017`
 7. `ssh user@localhost  -N -f -L 27017:saral-dev-api.anuvaad.org:27017`
+8. Commands to upload files:
+ `scp <files> ubuntu@saral-xxx-api.anuvaad.org:/home/ubuntu`
 
 ## CICD for Build and Deploy
 
