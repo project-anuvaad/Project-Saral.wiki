@@ -13,14 +13,8 @@
 3. cd %FRONT_END_FOLDER%/SaralApp/android
 
 >> `gradlew assembleDebug`
+ (OR)
+>> `gradlew assembleRelease`
 
 
-2. steps for release version =>
-
-cd android
-
-gradlew assembleRelease   
- 
------------- if assets error then try this command-------------------
-
-gradlew assembleRelease -x bundleReleaseJsAndAssets
+4. `gradlew assembleRelease -x bundleReleaseJsAndAssets`
