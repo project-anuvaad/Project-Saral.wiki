@@ -23,6 +23,7 @@
 https://jenkins.idc.tarento.com/job/Saral/job/saral-backend/
 
 2. Feed Image name with tag (say saral-backend:1.0-latest) for below dev server deployment.
+Note: This job has the option to reload saral reference data into the backend database.
 https://jenkins.idc.tarento.com/job/Saral/job/deploy-to-poc/
 
 ## Backend APIs
