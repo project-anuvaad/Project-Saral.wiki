@@ -10,6 +10,13 @@
 8. Commands to upload files:
  `scp <files> ubuntu@saral-xxx-api.anuvaad.org:/home/ubuntu`
 
+## Reload latest data into Dev Server
+
+>> `docker exec -it $(docker ps -aqf "name=^saralpoc_saral-backend") node ./data/import-data.js --delete`
+
+>> `docker exec -it $(docker ps -aqf "name=^saralpoc_saral-backend") node ./data/import-data.js --import`
+
+
 ## CICD for Build and Deploy
 
 1. Trigger below build to publish latest image to docker hub. Change Image or tag name as needed.
