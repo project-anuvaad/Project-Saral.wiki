@@ -18,3 +18,5 @@
 
 
 4. `gradlew assembleRelease -x bundleReleaseJsAndAssets`
+
+5. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
